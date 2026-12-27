@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Mina's Restaurant</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="account.html">My Account</a>
+      </nav>
+    </header>
+
+    <main class="checkout-container">
+      <h1>Complete Your Order</h1>
+      <p>Review your meals and enter your delivery details.</p>
+
+      <section class="checkout-section">
+        <h2>Your Order</h2>
+        <div id="checkout-items"></div>
+        <h3>Subtotal: <span id="checkout-subtotal">£0.00</span></h3>
+        <h3>Delivery Fee: <span id="delivery-fee">To be calculated</span></h3>
+        <h2>Order Total: <span id="checkout-total">£0.00</span></h2>
+      </section>
+
+      <section class="checkout-section">
+        <h2>Delivery Details</h2>
+
+        <form id="checkout-form">
+          <input
+            type="text"
+            id="customer-name"
+            placeholder="Full name"
+            required
+          />
+
+          <input
+            type="tel"
+            id="customer-phone"
+            placeholder="Phone number"
+            required
+          />
+
+          <input
+            type="text"
+            id="delivery-address"
+            placeholder="Delivery address"
+            required
+          />
+
+          <input
+            type="text"
+            id="delivery-postcode"
+            placeholder="Postcode"
+            required
+          />
+
+          <textarea
+            id="delivery-instructions"
+            placeholder="Additional delivery instructions"
+          ></textarea>
+
+          <button type="submit">Continue to Payment</button>
+        </form>
+      </section>
+
+      <a href="menu.html">Return to Menu</a>
+    </main>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

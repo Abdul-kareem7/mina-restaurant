@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Menu | Mina's Restaurant</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">Mina's<span>.</span></a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html">My Account</a></li>
+        </ul>
+
+        <a href="#cart" class="nav-btn"
+          >My Cart (<span id="cart-count">0</span>)</a
+        >
+      </nav>
+    </header>
+
+    <main class="menu-page">
+      <section class="menu-heading">
+        <p class="eyebrow">FRESHLY PREPARED WITH LOVE</p>
+        <h1>Explore Our Menu</h1>
+        <p>Discover delicious meals and treats made just for you.</p>
+      </section>
+
+      <section class="menu-section">
+        <h2>Rice Dishes</h2>
+        <div class="menu-grid">
+          <article class="food-card">
+            <div class="food-image rice-image">🍚</div>
+            <div class="food-info">
+              <h3>Jollof Rice</h3>
+              <p>Our delicious Nigerian-style jollof rice.</p>
+              <label for="jollof-size">Choose portion:</label>
+              <select id="jollof-size">
+                <option value="Small">Small — £6</option>
+                <option value="Medium">Medium — £9</option>
+                <option value="Large">Large — £13</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Jollof Rice"
+                data-select="jollof-size"
+                data-prices='{"Small":6,"Medium":9,"Large":13}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image fried-image">🍛</div>
+            <div class="food-info">
+              <h3>Fried Rice</h3>
+              <p>Colourful fried rice with vegetables.</p>
+              <label for="fried-size">Choose portion:</label>
+              <select id="fried-size">
+                <option value="Small">Small — £7</option>
+                <option value="Medium">Medium — £10</option>
+                <option value="Large">Large — £14</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Fried Rice"
+                data-select="fried-size"
+                data-prices='{"Small":7,"Medium":10,"Large":14}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image white-image">🍚</div>
+            <div class="food-info">
+              <h3>White Rice</h3>
+              <p>Fluffy white rice, perfect with your favourite sauce.</p>
+              <label for="white-size">Choose portion:</label>
+              <select id="white-size">
+                <option value="Small">Small — £5</option>
+                <option value="Medium">Medium — £8</option>
+                <option value="Large">Large — £11</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="White Rice"
+                data-select="white-size"
+                data-prices='{"Small":5,"Medium":8,"Large":11}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section">
+        <h2>Traditional Meals</h2>
+        <div class="menu-grid">
+          <article class="food-card">
+            <div class="food-image traditional-image">🥘</div>
+            <div class="food-info">
+              <h3>Amala & Ewedu</h3>
+              <p>A classic Nigerian traditional meal.</p>
+              <label for="amala-size">Choose portion:</label>
+              <select id="amala-size">
+                <option value="Small">Small — £9</option>
+                <option value="Medium">Medium — £12</option>
+                <option value="Large">Large — £16</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Amala & Ewedu"
+                data-select="amala-size"
+                data-prices='{"Small":9,"Medium":12,"Large":16}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image traditional-image">🍲</div>
+            <div class="food-info">
+              <h3>Egusi Soup</h3>
+              <p>Rich Nigerian melon seed soup.</p>
+              <label for="egusi-size">Choose portion:</label>
+              <select id="egusi-size">
+                <option value="Small">Small — £8</option>
+                <option value="Medium">Medium — £12</option>
+                <option value="Large">Large — £16</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Egusi Soup"
+                data-select="egusi-size"
+                data-prices='{"Small":8,"Medium":12,"Large":16}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image traditional-image">🥣</div>
+            <div class="food-info">
+              <h3>Ogbono Soup</h3>
+              <p>Traditional Nigerian draw soup.</p>
+              <label for="ogbono-size">Choose portion:</label>
+              <select id="ogbono-size">
+                <option value="Small">Small — £8</option>
+                <option value="Medium">Medium — £12</option>
+                <option value="Large">Large — £16</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Ogbono Soup"
+                data-select="ogbono-size"
+                data-prices='{"Small":8,"Medium":12,"Large":16}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section">
+        <h2>Proteins & Extras</h2>
+        <div class="menu-grid">
+          <article class="food-card">
+            <div class="food-image protein-image">🍗</div>
+            <div class="food-info">
+              <h3>Chicken</h3>
+              <p>Deliciously prepared chicken.</p>
+              <label for="chicken-size">Choose quantity:</label>
+              <select id="chicken-size">
+                <option value="1 piece">1 piece — £3</option>
+                <option value="2 pieces">2 pieces — £5</option>
+                <option value="3 pieces">3 pieces — £7</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Chicken"
+                data-select="chicken-size"
+                data-prices='{"1 piece":3,"2 pieces":5,"3 pieces":7}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image protein-image">🥩</div>
+            <div class="food-info">
+              <h3>Beef</h3>
+              <p>Tender, tasty beef portions.</p>
+              <label for="beef-size">Choose quantity:</label>
+              <select id="beef-size">
+                <option value="1 piece">1 piece — £3</option>
+                <option value="2 pieces">2 pieces — £5</option>
+                <option value="3 pieces">3 pieces — £7</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Beef"
+                data-select="beef-size"
+                data-prices='{"1 piece":3,"2 pieces":5,"3 pieces":7}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image protein-image">🐟</div>
+            <div class="food-info">
+              <h3>Fish</h3>
+              <p>Freshly prepared fish.</p>
+              <label for="fish-size">Choose quantity:</label>
+              <select id="fish-size">
+                <option value="1 piece">1 piece — £4</option>
+                <option value="2 pieces">2 pieces — £7</option>
+                <option value="3 pieces">3 pieces — £10</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Fish"
+                data-select="fish-size"
+                data-prices='{"1 piece":4,"2 pieces":7,"3 pieces":10}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section">
+        <h2>Cakes, Desserts & Drinks</h2>
+        <div class="menu-grid">
+          <article class="food-card">
+            <div class="food-image cake-image">🎂</div>
+            <div class="food-info">
+              <h3>Celebration Cake</h3>
+              <p>Beautiful cakes for special occasions.</p>
+              <label for="cake-size">Choose size:</label>
+              <select id="cake-size">
+                <option value="Small">Small — £25</option>
+                <option value="Medium">Medium — £40</option>
+                <option value="Large">Large — £60</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Celebration Cake"
+                data-select="cake-size"
+                data-prices='{"Small":25,"Medium":40,"Large":60}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-image drink-image">🥤</div>
+            <div class="food-info">
+              <h3>Soft Drink</h3>
+              <p>A refreshing drink to accompany your meal.</p>
+              <label for="drink-size">Choose size:</label>
+              <select id="drink-size">
+                <option value="Small">Small — £2</option>
+                <option value="Medium">Medium — £3</option>
+                <option value="Large">Large — £4</option>
+              </select>
+              <button
+                class="add-btn"
+                data-name="Soft Drink"
+                data-select="drink-size"
+                data-prices='{"Small":2,"Medium":3,"Large":4}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Shopping Cart -->
+      <section class="cart-section" id="cart">
+        <h2>Your Shopping Cart</h2>
+
+        <div id="cart-items">
+          <p class="empty-cart">Your cart is currently empty.</p>
+        </div>
+
+        <div class="cart-total">
+          <h3>Total: <span id="cart-total">£0.00</span></h3>
+          <button id="clear-cart" class="clear-btn">Clear Cart</button>
+          <button id="checkout-btn" class="checkout-btn">
+            Continue to Checkout
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h2>Mina's<span>.</span></h2>
+      <p>Good Food. Beautiful Moments.</p>
+      <p class="copyright">© 2026 Mina's Restaurant. All rights reserved.</p>
+    </footer>
+
+    <a
+      href="https://wa.me/447765741660"
+      class="whatsapp-btn"
+      target="_blank"
+      rel="noopener noreferrer"
+      >WhatsApp</a
+    >
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

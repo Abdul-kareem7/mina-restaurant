@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Events & Catering | Mina's Restaurant</title>
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">Mina's<span>.</span></a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html">My Account</a></li>
+        </ul>
+
+        <a href="menu.html" class="nav-btn">Order Food</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="event-hero">
+        <p class="eyebrow">LET US MAKE IT SPECIAL</p>
+
+        <h1>
+          Beautiful Events.<br />
+          <span>Unforgettable Moments.</span>
+        </h1>
+
+        <p>
+          From delicious party catering to beautiful decorations, let Mina's
+          Restaurant help bring your celebration to life.
+        </p>
+
+        <a href="#booking-form" class="primary-btn"> Request a Booking </a>
+      </section>
+
+      <!-- Services -->
+      <section class="event-services">
+        <div class="section-heading">
+          <p class="eyebrow">OUR EVENT SERVICES</p>
+          <h2>What Can We Do For You?</h2>
+        </div>
+
+        <div class="event-grid">
+          <div class="event-card">
+            <div class="event-icon">🍽️</div>
+            <h3>Party Catering</h3>
+            <p>Delicious food packages for parties and gatherings.</p>
+          </div>
+
+          <div class="event-card">
+            <div class="event-icon">🎂</div>
+            <h3>Custom Cakes</h3>
+            <p>Beautiful cakes designed for your special occasions.</p>
+          </div>
+
+          <div class="event-card">
+            <div class="event-icon">🎊</div>
+            <h3>Event Decoration</h3>
+            <p>Creative decoration to make your venue memorable.</p>
+          </div>
+
+          <div class="event-card">
+            <div class="event-icon">✨</div>
+            <h3>Event Planning</h3>
+            <p>Planning and coordination for your special day.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking Form -->
+      <section class="booking-section" id="booking-form">
+        <div class="booking-heading">
+          <p class="eyebrow">START PLANNING</p>
+          <h2>Tell Us About Your Event</h2>
+          <p>
+            Submit your requirements and Mina will review your request and
+            prepare a quotation.
+          </p>
+        </div>
+
+        <form id="event-form">
+          <div class="form-group">
+            <label for="customer-name">Full Name *</label>
+            <input
+              type="text"
+              id="customer-name"
+              required
+              placeholder="Enter your full name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email Address *</label>
+            <input
+              type="email"
+              id="customer-email"
+              required
+              placeholder="Enter your email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone">Phone Number *</label>
+            <input
+              type="tel"
+              id="customer-phone"
+              required
+              placeholder="Enter your phone number"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="event-type">Type of Event *</label>
+            <select id="event-type" required>
+              <option value="">Select an event</option>
+              <option>Birthday Party</option>
+              <option>Wedding</option>
+              <option>Engagement</option>
+              <option>Graduation</option>
+              <option>Corporate Event</option>
+              <option>Family Gathering</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="event-date">Event Date *</label>
+            <input type="date" id="event-date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="event-location">Event Location *</label>
+            <input
+              type="text"
+              id="event-location"
+              required
+              placeholder="Enter your event location"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="guest-count">Estimated Number of Guests</label>
+            <input
+              type="number"
+              id="guest-count"
+              min="1"
+              placeholder="e.g. 100"
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Services Required *</label>
+
+            <div class="service-options">
+              <label>
+                <input type="checkbox" name="services" value="Party Catering" />
+                Party Catering
+              </label>
+
+              <label>
+                <input type="checkbox" name="services" value="Custom Cake" />
+                Custom Cake
+              </label>
+
+              <label>
+                <input
+                  type="checkbox"
+                  name="services"
+                  value="Event Decoration"
+                />
+                Event Decoration
+              </label>
+
+              <label>
+                <input type="checkbox" name="services" value="Event Planning" />
+                Event Planning
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="event-budget">Estimated Budget (£)</label>
+            <input
+              type="number"
+              id="event-budget"
+              min="0"
+              placeholder="Your estimated budget"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="inspiration">Upload Inspiration Photo (Optional)</label>
+            <input type="file" id="inspiration" accept="image/*" />
+          </div>
+
+          <div class="form-group">
+            <label for="event-details">Additional Requirements</label>
+            <textarea
+              id="event-details"
+              rows="5"
+              placeholder="Tell us more about what you need..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            Submit Booking Request
+          </button>
+
+          <p id="booking-message"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <h2>Mina's<span>.</span></h2>
+      <p>Good Food. Beautiful Moments.</p>
+      <p class="copyright">© 2026 Mina's Restaurant. All rights reserved.</p>
+    </footer>
+
+    <a
+      href="https://wa.me/447765741660"
+      class="whatsapp-btn"
+      target="_blank"
+      rel="noopener noreferrer"
+      >WhatsApp</a
+    >
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

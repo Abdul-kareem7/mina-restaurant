@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Mina's Restaurant</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="index.html" class="logo">Mina's<span>.</span></a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our Menu</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="account.html">My Account</a></li>
+        </ul>
+
+        <a href="menu.html" class="nav-btn">Order Food</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-hero">
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h1>Let's Talk.</h1>
+        <p>Have a question, an order or an event in mind? Get in touch.</p>
+      </section>
+
+      <section class="contact-section">
+        <div class="contact-info">
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>We're Here To Help</h2>
+
+          <div class="contact-item">
+            <h3>WhatsApp</h3>
+            <p>Chat directly with Mina's Restaurant.</p>
+            <a
+              href="https://wa.me/447765741660"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              +44 7765 741660
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <h3>Location</h3>
+            <p>London, United Kingdom</p>
+          </div>
+
+          <div class="contact-item">
+            <h3>Our Services</h3>
+            <p>
+              Food delivery, cakes, party catering, event decoration and
+              planning.
+            </p>
+          </div>
+
+          <a
+            href="https://wa.me/447765741660"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="primary-btn"
+          >
+            Message Us on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-form-container">
+          <h2>Send Us a Message</h2>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Your Name *</label>
+              <input
+                type="text"
+                id="contact-name"
+                placeholder="Your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address *</label>
+              <input
+                type="email"
+                id="contact-email"
+                placeholder="Your email address"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">What is your enquiry about?</label>
+              <select id="contact-subject" required>
+                <option value="">Choose a subject</option>
+                <option>Food Order</option>
+                <option>Cake Order</option>
+                <option>Party Catering</option>
+                <option>Event Decoration</option>
+                <option>Event Planning</option>
+                <option>Other Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Your Message *</label>
+              <textarea
+                id="contact-message"
+                rows="6"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              Continue to WhatsApp
+            </button>
+
+            <p id="contact-feedback"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h2>Mina's<span>.</span></h2>
+      <p>Good Food. Beautiful Moments.</p>
+      <p class="copyright">© 2026 Mina's Restaurant. All rights reserved.</p>
+    </footer>
+
+    <a
+      href="https://wa.me/447765741660"
+      class="whatsapp-btn"
+      target="_blank"
+      rel="noopener noreferrer"
+      >WhatsApp</a
+    >
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
